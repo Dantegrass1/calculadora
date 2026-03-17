@@ -1,3 +1,3 @@
 #Creando una calculadora
 
-input()
+entrada = input()
